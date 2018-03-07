@@ -5,3 +5,4 @@
 1. [Creating Face-Based AR Experiences](https://developer.apple.com/documentation/arkit/creating_face_based_ar_experiences)
 1. [Morph target animation](https://en.wikipedia.org/wiki/Morph_target_animation)
 1. [SCNMorpher](https://developer.apple.com/documentation/scenekit/scnmorpher)
+1. [iPhone X ARKit Face Tracking](https://mp.weixin.qq.com/s/YJ82vQYHAMmtueDgHgKcNA)
