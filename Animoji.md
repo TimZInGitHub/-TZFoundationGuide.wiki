@@ -6,3 +6,4 @@
 1. [Morph target animation](https://en.wikipedia.org/wiki/Morph_target_animation)
 1. [SCNMorpher](https://developer.apple.com/documentation/scenekit/scnmorpher)
 1. [iPhone X ARKit Face Tracking](https://mp.weixin.qq.com/s/YJ82vQYHAMmtueDgHgKcNA)
+1. [ARKit-基于Face的AR体验](http://fighting300.com/2017/09/13/ARKit-Face/)
